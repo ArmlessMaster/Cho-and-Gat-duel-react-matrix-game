@@ -1,0 +1,65 @@
+
+.health-bar-action-buttons-containers {
+  display: flex;
+  position: absolute;
+  right: 88%;
+  padding-top: 2.5%;
+  padding-bottom: 1%;
+
+}
+.health-bar-action-buttons-containers1 {
+  display: flex;
+  position: absolute;
+  left: 88%;
+  padding-top: 2.5%;
+  padding-bottom: 1%;
+}
+
+.container {
+  margin: 0 auto;
+
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(to bottom,
+      rgb(23, 30, 39) 0%,
+      rgb(98, 112, 128)30%,
+      rgb(85, 97, 115)60%,
+      rgb(41, 44, 64) 75%,
+      rgba(84, 108, 73, 255) 90%) rgb(60, 60, 68) 100%;
+
+  .action-buttons-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    column-gap: 25px;
+    padding-bottom: 20px;
+
+    .nes-btn {
+      width: 125px;
+    }
+  }
+
+  .nesbutton-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap:15px;
+    padding-bottom: 2rem;
+
+  }
+}
+
+.background-image {
+  padding-top: 50px;
+  padding-bottom: 50px;
+  width: 100%;
+}
+
+
+
+.nes-container.is-rounded{
+  border-image-slice: 1 !important;
+  border-image-width: 1 !important;
+  border-image-source: none;
+}

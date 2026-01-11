@@ -1,0 +1,18 @@
+body {
+  -ms-user-select: none;
+  -moz-user-select: none;
+  -webkit-user-select: none;
+  user-select: none;
+  background-image: url("../images/pattern-randomizedDark.svg");
+  &::-webkit-scrollbar-thumb {
+    background-color: #0000005d;
+    border-radius: 1vw;
+  }
+  &::-webkit-scrollbar {
+    width: 0.3vw;
+  }
+}
+
+* {
+  outline: none;
+}

@@ -1,0 +1,23 @@
+caption {
+    text-align: center !important;
+    caption-side: top !important;
+    color: #212529 !important;
+}
+.table-content{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    margin-left: auto;
+    margin-right: auto;
+    position: absolute;
+    z-index: 10;
+    margin-top: 100px;
+    div{
+        margin: 10px;
+    }
+
+    .table-math{
+        width: 50%;
+    }
+}

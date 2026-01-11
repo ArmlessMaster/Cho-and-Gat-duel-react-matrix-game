@@ -1,0 +1,37 @@
+.start-menu-wrapper{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    margin-top: 190px;
+    margin-bottom: 22px;
+    p{
+        font-size: 18px;
+        color: #fff;
+    }
+}
+
+.start-menu-content{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 110px;
+    width: 90%;
+    margin-left: auto;
+    margin-right: auto;
+    div{
+        margin: 50px;
+    }
+}
+
+.start-menu-button{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+caption {
+    text-align: center !important;
+    caption-side: top !important;
+    color: #fff !important;
+}
